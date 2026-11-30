@@ -6,7 +6,7 @@
     - duplicate scoring code in padel collision if-statements
     - ball speedup only affects x-axis -> it only gets flatter. Should this be changed?
     - corner hit bug: check ball with radius, not only center point at edge of padels
-    - add sounds and music
+    - add sounds (in code) and music (create song, should loop)
 */
 
 #include "raylib.h"
